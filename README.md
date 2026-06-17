@@ -88,7 +88,7 @@ python main.py
 
 Sujit Kumar Padhan
 
-🔗 GitHub:  
+🔗 GitHub:  https://github.com/SujitKumarPadhan/Drowsiness-Detection-System
 💼 LinkedIn: www.linkedin.com/in/sujit-padhan-5024053ab  
 📧 Email: padhansujit36@gmail.com 
 
