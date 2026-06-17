@@ -88,9 +88,9 @@ python main.py
 
 Sujit Kumar Padhan
 
-🔗 GitHub: https://github.com/your-username  
-💼 LinkedIn: https://www.linkedin.com/in/your-name/  
-📧 Email: yourname@gmail.com  
+🔗 GitHub:  
+💼 LinkedIn: www.linkedin.com/in/sujit-padhan-5024053ab  
+📧 Email: padhansujit36@gmail.com 
 
 
 
